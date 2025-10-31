@@ -112,8 +112,9 @@ class JSONServer(HandleRequests):
 
     def do_POST(self):
         """Handle POST requests from a client"""
-
-        pass
+        # url = self.parse_url(self.path)
+        # pk = url{"pk"}
+        # pass 
 
 
 
